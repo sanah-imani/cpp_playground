@@ -1,0 +1,3 @@
+/home/simani/cpp-playground/build/CMakeFiles/playground.dir
+/home/simani/cpp-playground/build/CMakeFiles/edit_cache.dir
+/home/simani/cpp-playground/build/CMakeFiles/rebuild_cache.dir
